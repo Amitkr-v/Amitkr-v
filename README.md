@@ -42,6 +42,25 @@
 <br />
 <br />
 
+<a href="https://play.google.com/store/apps/details?id=com.vacancyi.app&pcampaignid=web_share">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/play_dark.svg" />
+  <img src="assets/play_light.svg" width="196" alt="Get Vacancyi on Google Play" />
+</picture>
+</a>
+<a href="https://vacancyi.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pill_vacancyi_dark.svg" />
+  <img src="assets/pill_vacancyi_light.svg" width="150" alt="Visit vacancyi.com" />
+</picture>
+</a>
+<a href="https://collegeclub.io">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pill_collegeclub_dark.svg" />
+  <img src="assets/pill_collegeclub_light.svg" width="165" alt="Visit collegeclub.io" />
+</picture>
+</a>
+
 </div>
 
 <br />
