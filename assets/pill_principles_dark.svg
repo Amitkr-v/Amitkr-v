@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="40" viewBox="0 0 113 40" fill="none" role="img" aria-label="Principles"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(36px,-24px)}}
+@keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-44px,22px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes roles{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{50%{opacity:.2}}
+.o1{animation:drift 14s ease-in-out infinite}
+.o2{animation:drift2 17s ease-in-out infinite}
+.o3{animation:drift 20s ease-in-out infinite reverse}
+.f1{animation:float 6s ease-in-out infinite}
+.f2{animation:float 6s ease-in-out -2s infinite}
+.f3{animation:float 6s ease-in-out -4s infinite}
+.role{opacity:0;animation:roles 12s ease-in-out infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+.bl{animation:blink 1.2s steps(2,start) infinite}
+</style><defs></defs><rect x=".5" y=".5" width="112" height="39" rx="20" fill="#111729" stroke="#252E4D"/><text x="19" y="25" font-size="13" font-weight="600" fill="#E8EBF7">Principles</text></svg>

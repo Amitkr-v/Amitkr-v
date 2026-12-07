@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="184" viewBox="0 0 420 184" fill="none" role="img" aria-label="Contact for a new project"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(36px,-24px)}}
+@keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-44px,22px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes roles{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{50%{opacity:.2}}
+.o1{animation:drift 14s ease-in-out infinite}
+.o2{animation:drift2 17s ease-in-out infinite}
+.o3{animation:drift 20s ease-in-out infinite reverse}
+.f1{animation:float 6s ease-in-out infinite}
+.f2{animation:float 6s ease-in-out -2s infinite}
+.f3{animation:float 6s ease-in-out -4s infinite}
+.role{opacity:0;animation:roles 12s ease-in-out infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+.bl{animation:blink 1.2s steps(2,start) infinite}
+</style><defs><linearGradient id="cg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="420" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#4338CA"/><stop offset=".55" stop-color="#7E22CE"/><stop offset="1" stop-color="#0E7490"/><animateTransform attributeName="gradientTransform" type="translate" values="-160 0;160 0;-160 0" dur="9s" repeatCount="indefinite"/></linearGradient></defs><rect width="420" height="184" rx="20" fill="url(#cg)"/><circle cx="360" cy="30" r="90" fill="#FFFFFF" opacity=".08"><animate attributeName="r" values="80;110;80" dur="7s" repeatCount="indefinite"/></circle><text class="m" x="24" y="56" font-size="11" letter-spacing="1.4" fill="#FFFFFF" opacity=".8">NEXT PROJECT</text><text x="24" y="104" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#FFFFFF">Have a project in mind?</text><text x="24" y="134" font-size="14" fill="#FFFFFF" opacity=".88">Let's talk about what you want to ship.</text><circle cx="380" cy="142" r="18" fill="#FFFFFF"/><g transform="translate(374,137) scale(1.0)"><path d="M0 9 L9 0 M2 0 H9 V7" stroke="#4338CA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

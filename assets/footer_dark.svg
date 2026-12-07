@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="80" viewBox="0 0 880 80" fill="none" role="img" aria-label="Footer"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(36px,-24px)}}
+@keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-44px,22px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes roles{0%{opacity:0;transform:translateY(8px)}4%,22%{opacity:1;transform:translateY(0)}26%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{50%{opacity:.2}}
+.o1{animation:drift 14s ease-in-out infinite}
+.o2{animation:drift2 17s ease-in-out infinite}
+.o3{animation:drift 20s ease-in-out infinite reverse}
+.f1{animation:float 6s ease-in-out infinite}
+.f2{animation:float 6s ease-in-out -2s infinite}
+.f3{animation:float 6s ease-in-out -4s infinite}
+.role{opacity:0;animation:roles 12s ease-in-out infinite}
+.r2{animation-delay:3s}.r3{animation-delay:6s}.r4{animation-delay:9s}
+.bl{animation:blink 1.2s steps(2,start) infinite}
+</style><defs><linearGradient id="fl" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#252E4D" stop-opacity="0"/><stop offset=".5" stop-color="#8B90FF"/><stop offset="1" stop-color="#252E4D" stop-opacity="0"/></linearGradient></defs><rect y="20" width="880" height="1.5" fill="url(#fl)"/><text class="m" x="440.0" y="54" text-anchor="middle" font-size="11" letter-spacing="1.2" fill="#8E96B3">DESIGNED AND BUILT BY AMIT KUMAR VERMA</text><circle cx="440.0" cy="20.7" r="3.5" fill="#22D3EE"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle></svg>
