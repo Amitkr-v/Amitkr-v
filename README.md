@@ -231,29 +231,10 @@ Interface focused builds where motion, layout and performance carry the brand.
   <img src="assets/sec_activity_light.svg" width="100%" alt="Activity" />
 </picture>
 
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent&title_color=4F8CFF&text_color=FFFFFF&icon_color=F97316&ring_color=2563EB" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&text_color=0A0A0A&icon_color=F97316&ring_color=2563EB" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats_dark.svg" />
+  <img src="assets/stats_light.svg" width="100%" alt="GitHub activity: contributions, commits, pull requests, stars, top languages and contribution heatmap." />
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&title_color=4F8CFF&text_color=FFFFFF&langs_count=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&title_color=2563EB&text_color=0A0A0A&langs_count=6" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
-</picture>
-
-<br />
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&bg_color=0A0A0A&color=FFFFFF&line=2563EB&point=F97316&area=true&area_color=16264A&hide_border=true&radius=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&bg_color=FFFFFF&color=0A0A0A&line=2563EB&point=F97316&area=true&area_color=DBE7FF&hide_border=true&radius=12" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&area=true&hide_border=true" alt="Contribution activity graph" />
-</picture>
-
-</div>
 
 <br />
 
