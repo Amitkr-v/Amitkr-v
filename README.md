@@ -42,12 +42,6 @@
 <br />
 <br />
 
-<a href="https://play.google.com/store/apps/details?id=com.vacancyi.app&pcampaignid=web_share">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/play_dark.svg" />
-  <img src="assets/play_light.svg" width="196" alt="Get Vacancyi on Google Play" />
-</picture>
-</a>
 <a href="https://vacancyi.com">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pill_vacancyi_dark.svg" />
@@ -240,13 +234,13 @@ Interface focused builds where motion, layout and performance carry the brand.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent&title_color=A5B4FC&text_color=C7D2FE&icon_color=22D3EE&ring_color=8B5CF6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent&title_color=4F46E5&text_color=334155&icon_color=0891B2&ring_color=6D28D9" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent&title_color=4F8CFF&text_color=FFFFFF&icon_color=F97316&ring_color=2563EB" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&text_color=0A0A0A&icon_color=F97316&ring_color=2563EB" />
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=Amitkr-v&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&title_color=A5B4FC&text_color=C7D2FE&langs_count=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&title_color=4F46E5&text_color=334155&langs_count=6" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&title_color=4F8CFF&text_color=FFFFFF&langs_count=6" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&title_color=2563EB&text_color=0A0A0A&langs_count=6" />
   <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amitkr-v&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
 </picture>
 
@@ -254,8 +248,8 @@ Interface focused builds where motion, layout and performance carry the brand.
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&bg_color=0A0E1A&color=A5B4FC&line=8B5CF6&point=22D3EE&area=true&area_color=312E81&hide_border=true&radius=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&bg_color=FFFFFF&color=4F46E5&line=6366F1&point=0891B2&area=true&area_color=C7D2FE&hide_border=true&radius=12" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&bg_color=0A0A0A&color=FFFFFF&line=2563EB&point=F97316&area=true&area_color=16264A&hide_border=true&radius=12" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&bg_color=FFFFFF&color=0A0A0A&line=2563EB&point=F97316&area=true&area_color=DBE7FF&hide_border=true&radius=12" />
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Amitkr-v&area=true&hide_border=true" alt="Contribution activity graph" />
 </picture>
 
@@ -292,12 +286,6 @@ Interface focused builds where motion, layout and performance carry the brand.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pill_github_dark.svg" />
   <img src="assets/pill_github_light.svg" width="105" alt="GitHub" />
-</picture>
-</a>
-<a href="https://play.google.com/store/apps/details?id=com.vacancyi.app&pcampaignid=web_share">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/play_dark.svg" />
-  <img src="assets/play_light.svg" width="196" alt="Get Vacancyi on Google Play" />
 </picture>
 </a>
 
