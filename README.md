@@ -185,8 +185,8 @@ Interface focused builds where motion, layout and performance carry the brand.
 
 <a name="stack"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack_light.svg" />
-  <img src="assets/stack_dark.svg" width="100%" alt="Languages: TypeScript, JavaScript, Dart, Python. Frontend: React, Next.js, Tailwind CSS, GSAP, Framer Motion. Mobile: Flutter, Android. Backend: NestJS, Express, Node.js, REST, WebSockets, BullMQ. Data: PostgreSQL, Prisma, MongoDB, Redis, Firebase. Delivery: Docker, GitHub Actions, Jest, Playwright, Linux, Vercel, Render." />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec_stack_light.svg" />
+  <img src="assets/sec_stack_dark.svg" width="100%" alt="Stack" />
 </picture>
 <div align="center">
 <picture>
