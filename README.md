@@ -185,14 +185,14 @@ Interface focused builds where motion, layout and performance carry the brand.
 
 <a name="stack"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sec_stack_dark.svg" />
-  <img src="assets/sec_stack_light.svg" width="100%" alt="Stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack_light.svg" />
+  <img src="assets/stack_dark.svg" width="100%" alt="Languages: TypeScript, JavaScript, Dart, Python. Frontend: React, Next.js, Tailwind CSS, GSAP, Framer Motion. Mobile: Flutter, Android. Backend: NestJS, Express, Node.js, REST, WebSockets, BullMQ. Data: PostgreSQL, Prisma, MongoDB, Redis, Firebase. Delivery: Docker, GitHub Actions, Jest, Playwright, Linux, Vercel, Render." />
 </picture>
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,dart,py,nodejs,react,nextjs,tailwind,nestjs,express,postgres,prisma,mongodb,redis,firebase,flutter,docker,githubactions,linux,git,vercel&perline=11&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,dart,py,nodejs,react,nextjs,tailwind,nestjs,express,postgres,prisma,mongodb,redis,firebase,flutter,docker,githubactions,linux,git,vercel&perline=11&theme=light" />
-  <img src="https://skillicons.dev/icons?i=ts,js,dart,py,nodejs,react,nextjs,tailwind,nestjs,express,postgres,prisma,mongodb,redis,firebase,flutter,docker,githubactions,linux,git,vercel&perline=11" alt="Technology icons" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cdart%2Cpy%2Cnodejs%2Creact%2Cnextjs%2Ctailwind%2Cnestjs%2Cexpress%2Cpostgres%2Cprisma%2Cmongodb%2Credis%2Cfirebase%2Cflutter%2Cdocker%2Cgithubactions%2Clinux%2Cgit%2Cvercel&perline=11&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cdart%2Cpy%2Cnodejs%2Creact%2Cnextjs%2Ctailwind%2Cnestjs%2Cexpress%2Cpostgres%2Cprisma%2Cmongodb%2Credis%2Cfirebase%2Cflutter%2Cdocker%2Cgithubactions%2Clinux%2Cgit%2Cvercel&perline=11&theme=light" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cdart%2Cpy%2Cnodejs%2Creact%2Cnextjs%2Ctailwind%2Cnestjs%2Cexpress%2Cpostgres%2Cprisma%2Cmongodb%2Credis%2Cfirebase%2Cflutter%2Cdocker%2Cgithubactions%2Clinux%2Cgit%2Cvercel&perline=11&theme=light" alt="Technology icons" />
 </picture>
 </div>
 
