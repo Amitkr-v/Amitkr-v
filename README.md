@@ -184,7 +184,10 @@ Interface focused builds where motion, layout and performance carry the brand.
 <br />
 
 <a name="stack"></a>
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec_stack_dark.svg" />
+  <img src="assets/sec_stack_light.svg" width="100%" alt="Stack" />
+</picture>
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,dart,py,nodejs,react,nextjs,tailwind,nestjs,express,postgres,prisma,mongodb,redis,firebase,flutter,docker,githubactions,linux,git,vercel&perline=11&theme=dark" />
